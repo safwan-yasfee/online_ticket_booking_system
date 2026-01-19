@@ -1,0 +1,75 @@
+body {
+    background-color: #05203c; /* Dark blue background from image */
+    font-family: Arial, sans-serif;
+    padding: 50px;
+}
+
+.search-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Trip Type Dropdown styling */
+.trip-type select {
+    background: rgba(255, 255, 255, 0.1);
+    color: rgb(16, 15, 16);
+    border: 1px solid #020202;
+    padding: 8px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+/* The horizontal bar layout */
+.search-bar {
+    display: flex;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    align-items: center;
+    padding: 5px;
+}
+
+.input-group {
+    flex: 1;
+    padding: 10px 20px;
+    border-right: 2px solid #05203c; /* Creates the dark dividers */
+}
+
+.input-group:last-of-type {
+    border-right: none;
+}
+
+.input-group label {
+    display: block;
+    font-size: 12px;
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    border: none;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+    color: #333;
+}
+
+/* Search Button */
+.search-btn {
+    background-color: #0071ff;
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background 0.3s;
+}
+
+.search-btn:hover {
+    background-color: #0056b3;
+}

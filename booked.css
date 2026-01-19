@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+}
+ 
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+}
+ 
+.flight-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+ 
+.flight-info {
+    flex: 3;
+}
+ 
+.flight-info h3 {
+    margin: 0;
+}
+ 
+.price {
+    font-size: 20px;
+    font-weight: bold;
+}
+ 
+.book-btn {
+    background: #006ce4;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+ 
+.book-btn:hover {
+    background: #0054b8;
+}
+ 
